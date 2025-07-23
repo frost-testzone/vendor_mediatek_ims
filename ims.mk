@@ -19,6 +19,10 @@ LOCAL_PATH := vendor/mediatek/ims
 PRODUCT_SOONG_NAMESPACES += \
     vendor/mediatek/ims
 
+# MtkGbaService
+PRODUCT_PACKAGES += \
+    MtkGbaService
+
 # ImsService
 PRODUCT_PACKAGES += \
     ImsService
